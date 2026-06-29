@@ -1,0 +1,30 @@
+# ROS2 / colcon generated folders
+**/build/
+**/install/
+**/log/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Compiled files
+*.o
+*.so
+*.a
+
+# Logs / outputs / data
+*.log
+*.bag
+*.db3
+*.mp4
+*.avi
+*.zip
+data/
+datasets/
+outputs/
+runs/
+
+# Environment files
+.env
